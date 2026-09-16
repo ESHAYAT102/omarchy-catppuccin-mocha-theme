@@ -1,3 +1,5 @@
+mode = "dark"
+
 accent = "#cba6f7"
 cursor = "#f5e0dc"
 foreground = "#cdd6f4"
